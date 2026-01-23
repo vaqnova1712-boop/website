@@ -201,127 +201,30 @@ export default function RootLayout({
         <meta name="MobileOptimized" content="320" />
 
         {/* Enhanced Organization Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Organization",
-              name: "VAQNOVA",
-              url: "https://vaqnova.com",
-              logo: "https://vaqnova.com/vaqnova-logo.png",
-              description:
-                "Leading enterprise software development company specializing in ERP systems, AI solutions, game development, and digital transformation services for global businesses.",
-              foundingDate: "2023",
-              sameAs: [
-                "https://instagram.com/vaqnova_tech",
-                "https://linkedin.com/company/vaqnova",
-                "https://github.com/vaqnova",
-              ],
-              contactPoint: [
-                {
-                  "@type": "ContactPoint",
-                  email: "vaqnova1712@gmail.com",
-                  contactType: "customer service",
-                  availableLanguage: ["English", "Hindi"],
-                  areaServed: "Worldwide",
-                },
-                {
-                  "@type": "ContactPoint",
-                  url: "https://vaqnova.com/contact",
-                  contactType: "sales",
-                  availableLanguage: ["English"],
-                  areaServed: "Worldwide",
-                },
-              ],
-              areaServed: [
-                {
-                  "@type": "Country",
-                  name: "United States",
-                },
-                {
-                  "@type": "Country",
-                  name: "United Kingdom",
-                },
-                {
-                  "@type": "Country",
-                  name: "Canada",
-                },
-                {
-                  "@type": "Country",
-                  name: "Australia",
-                },
-                {
-                  "@type": "Country",
-                  name: "Germany",
-                },
-                {
-                  "@type": "Country",
-                  name: "France",
-                },
-                {
-                  "@type": "Country",
-                  name: "Netherlands",
-                },
-                {
-                  "@type": "Country",
-                  name: "India",
-                },
-              ],
-              serviceType: [
-                "Enterprise Software Development",
-                "ERP Solutions",
-                "AI & Machine Learning",
-                "Game Development",
-                "Mobile App Development",
-                "Web Development",
-                "Cloud Solutions",
-                "Digital Transformation",
-                "Blockchain Development",
-                "IoT Solutions",
-                "Cybersecurity",
-                "DevOps Services",
-              ],
-              hasOfferCatalog: {
-                "@type": "OfferCatalog",
-                name: "VAQNOVA Services",
-                itemListElement: [
-                  {
-                    "@type": "Offer",
-                    itemOffered: {
-                      "@type": "Service",
-                      name: "Custom ERP Development",
-                      description:
-                        "Tailored ERP solutions for hotels, schools, gyms, and businesses",
-                    },
-                  },
-                  {
-                    "@type": "Offer",
-                    itemOffered: {
-                      "@type": "Service",
-                      name: "AI Solutions",
-                      description:
-                        "Text-to-Video AI, Text-to-3D AI, and machine learning services",
-                    },
-                  },
-                  {
-                    "@type": "Offer",
-                    itemOffered: {
-                      "@type": "Service",
-                      name: "Game Development",
-                      description: "Immersive mobile and web game development",
-                    },
-                  },
-                ],
-              },
-              aggregateRating: {
-                "@type": "AggregateRating",
-                ratingValue: "4.9",
-                reviewCount: "50",
-              },
-            }),
-          }}
-        />
+       <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://vaqnova.com/#organization",
+            name: "VAQNOVA",
+            url: "https://vaqnova.com",
+            logo: "https://vaqnova.com/google-logo.png",
+            sameAs: [
+              "https://instagram.com/vaqnova_tech",
+              "https://github.com/vaqnova"
+            ],
+            contactPoint: {
+              "@type": "ContactPoint",
+              email: "vaqnova1712@gmail.com",
+              contactType: "customer support",
+              availableLanguage: ["en"]
+            }
+          }),
+        }}
+      />
+
 
         {/* Website Schema */}
         <script
