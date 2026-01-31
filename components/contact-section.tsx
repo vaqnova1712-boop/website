@@ -58,14 +58,15 @@ export function ContactSection() {
                   </div>
                   <div>
                     <p className="text-gray-400 text-xs sm:text-sm">Email</p>
-                                      <a
-                      href="https://mail.google.com/mail/?view=cm&fs=1&to=vaqnova1712@gmail.com"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      vaqnova1712@gmail.com
-                    </a>
-    
+                                     <a
+                          href="https://mail.google.com/mail/?view=cm&fs=1&to=vaqnova1712@gmail.com"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          vaqnova1712@gmail.com
+                        </a>
+
+
                   </div>
                 </div>
 
