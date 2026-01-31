@@ -42,6 +42,8 @@ export function Footer() {
             </a>
             <a
               href="mailto:vaqnova1712@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
               className="w-10 h-10 rounded-full bg-white/5 hover:bg-[#4a9eff]/20 flex items-center justify-center transition-all duration-300 group"
               aria-label="Email us"
             >
@@ -61,7 +63,7 @@ export function Footer() {
           {/* Contact */}
           <div className="text-center">
             <p className="text-gray-400 text-xs sm:text-sm">
-              vaqnova1712@gmail.com
+              <a href="mailto:vaqnova1712@gmail.com" className="hover:text-[#4a9eff] transition-colors">vaqnova1712@gmail.com</a>
             </p>
             <p className="text-gray-500 text-xs mt-1">Global Operations</p>
           </div>
