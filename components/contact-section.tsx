@@ -65,7 +65,7 @@ export function ContactSection() {
                         >
                           vaqnova1712@gmail.com
                         </a>
-
+    
 
                   </div>
                 </div>
