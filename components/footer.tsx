@@ -40,14 +40,14 @@ export function Footer() {
             >
               <Instagram className="w-5 h-5 text-gray-400 group-hover:text-pink-400 transition-colors" />
             </a>
-            <a
+             <a
               href="https://mail.google.com/mail/?view=cm&fs=1&to=vaqnova1712@gmail.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 rounded-full bg-white/5 hover:bg-[#4a9eff]/20 flex items-center justify-center transition-all duration-300 group"
-              aria-label="Email us"
+              className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center group"
+              aria-label="Email"
             >
-              vaqnova1712@gmail.com
+              <Mail className="w-5 h-5 text-gray-400 group-hover:text-[#4a9eff]" />
             </a>
             <a
               href="https://vaqnova.com"
@@ -61,19 +61,18 @@ export function Footer() {
           </div>
 
           {/* Contact */}
-          <div className="text-center">
-            <p className="text-gray-400 text-xs sm:text-sm">
-              <a
-                href="https://mail.google.com/mail/?view=cm&fs=1&to=vaqnova1712@gmail.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-[#4a9eff] transition-colors"
-              >
-                vaqnova1712@gmail.com
-              </a>
-            </p>
+         <div className="text-center relative z-50 pointer-events-auto">
+            <a
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=vaqnova1712@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-400 hover:text-[#4a9eff] transition-colors text-xs sm:text-sm"
+            >
+              vaqnova1712@gmail.com
+            </a>
             <p className="text-gray-500 text-xs mt-1">Global Operations</p>
           </div>
+
 
           {/* Copyright */}
           <div className="text-center pt-4 border-t border-white/5 w-full">
