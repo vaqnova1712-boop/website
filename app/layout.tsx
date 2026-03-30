@@ -132,9 +132,13 @@ export const metadata: Metadata = {
   generator: "Next.js",
   icons: {
     icon: [
+      { url: "/vaqnova-logo.png", type: "image/png" },
       { url: "/favicon.ico", sizes: "48x48", type: "image/x-icon" },
     ],
-    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
+    apple: [
+      { url: "/apple-icon.png", sizes: "180x180", type: "image/png" },
+      { url: "/vaqnova-logo.png", sizes: "180x180", type: "image/png" },
+    ],
   },
   other: {
     "google-site-verification": "your-google-verification-code",
@@ -161,6 +165,9 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <link rel="canonical" href="https://vaqnova.com" />
+        <link rel="icon" href="/vaqnova-logo.png" type="image/png" />
+        <link rel="shortcut icon" href="/vaqnova-logo.png" type="image/png" />
+        <link rel="apple-touch-icon" href="/vaqnova-logo.png" sizes="180x180" />
         {/* Hreflang tags for international SEO */}
         <link rel="alternate" hreflang="en-us" href="https://vaqnova.com" />
         <link rel="alternate" hreflang="en-gb" href="https://vaqnova.com" />
